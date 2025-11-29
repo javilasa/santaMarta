@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-colonial-yellow: #F2D28B;
+  --color-santorini-blue: #416d83;
+  --color-olive-green: #BAB86C;
+  --color-off-white: #F8F8F8;
+  --color-deep-blue: #003366;
+}
