@@ -1,0 +1,32 @@
+[
+  {
+    "image": "https://images.unsplash.com/photo-1557161042-32b5d07c39b5?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Paseo en Velero",
+    "description": "Disfruta de un día soleado en el mar Caribe, visitando las más hermosas playas de Santa Marta."
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1572048280191-fd8861a35a66?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Caminata a la Ciudad Perdida",
+    "description": "Una aventura de varios días a través de la selva para descubrir las ruinas de una antigua ciudad indígena."
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1707212542562-4aa251583340?q=80&w=2874&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Buceo en Taganga",
+    "description": "Explora los arrecifes de coral y la vida marina en uno de los mejores lugares para bucear de Colombia."
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1588501069502-148419b6d214?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Visita a Minca",
+    "description": "Escápate a las montañas y disfruta del café, las cascadas y el aire fresco en este pueblo pintoresco."
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1518622391993-3e498d3c5f24?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Tour por el Centro Histórico",
+    "description": "Recorre las calles coloniales, visita la catedral y conoce la historia de la ciudad más antigua de Colombia."
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1598264288754-91a134d1a5c6?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Relájate en el Parque Tayrona",
+    "description": "Descubre playas vírgenes y senderos naturales en uno de los parques nacionales más espectaculares del país."
+  }
+]

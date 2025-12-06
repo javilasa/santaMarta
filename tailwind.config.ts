@@ -14,6 +14,8 @@ const config: Config = {
         "olive-green": "#A5C299",
         "off-white": "#F8F8F8",
         "dark-blue": "#001f3f",
+        "colombia-blue": "#002F6C",
+        "colombia-yellow": "#FFB81C",
       },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",

@@ -1,0 +1,19 @@
+<svg width="400" height="100" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=PT+Sans:wght@700&display=swap');
+    .colombia {
+      font-family: 'PT Sans', sans-serif;
+      font-size: 48px;
+      font-weight: 700;
+      fill: #002F6C;
+    }
+    .amable {
+      font-family: 'PT Sans', sans-serif;
+      font-size: 48px;
+      font-weight: 700;
+      fill: #FFB81C;
+    }
+  </style>
+  <text x="10" y="60" class="colombia">Colombia</text>
+  <text x="230" y="60" class="amable">amable</text>
+</svg>

@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import React, { useState } from "react";
 
 export default function Header() {
@@ -7,9 +8,12 @@ export default function Header() {
   return (
     <header className="bg-off-white shadow-md">
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
-        <h1 className="text-2xl font-bold text-dark-blue">
-          Santa Marta Paradise
-        </h1>
+        <Image
+          src="/images/logo-SantaMarta-Paradise2.svg"
+          alt="Santa Marta Paradise Logo"
+          width={400}
+          height={100}
+        />
         <nav className="hidden md:block">
           <ul className="flex space-x-4">
             <li>

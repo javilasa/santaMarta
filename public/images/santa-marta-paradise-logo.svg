@@ -1,0 +1,18 @@
+<svg width="400" height="100" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .santa-marta {
+      font-family: Arial, sans-serif;
+      font-size: 48px;
+      font-weight: 700;
+      fill: #000000;
+    }
+    .paradise {
+      font-family: Arial, sans-serif;
+      font-size: 48px;
+      font-weight: 700;
+      fill: #3E5F8A;
+    }
+  </style>
+  <text x="10" y="60" class="santa-marta">Santa Marta</text>
+  <text x="210" y="60" class="paradise">Paradise</text>
+</svg>
